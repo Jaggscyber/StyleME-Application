@@ -1,0 +1,5 @@
+id,name,description,category,color,price,image_url,buy_link
+1,Black Formal Pants,Classic black formal trousers for office or party wear.,pants,black,45.99,/static/images/BLACK_BOTTOM/black_pant_formals.jpg,https://www2.hm.com/en_in/productpage.1316752001.html
+2,Men's Party Wear,Stylish party wear for men.,suit,black,120,/static/images/PARTY_WEAR_MEN/party_wear_1.avif,https://www2.hm.com/en_in/productpage.1337744001.html
+3,Patterned Red Shirt,Red shirt with stylish patterns.,shirt,red,35.5,/static/images/RED_TOP/red_shirt_pattern1.webp,https://www2.hm.com/en_in/productpage.1339838002.html
+4,Plain Red Shirt,Classic plain red shirt for casual outings.,shirt,red,29.99,/static/images/RED_TOP/red_shirt_plain.webp,https://www2.hm.com/en_in/productpage.1314718006.html

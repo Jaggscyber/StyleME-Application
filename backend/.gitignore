@@ -1,0 +1,17 @@
+# Environments
+venv/
+env/
+.env
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases
+*.db
+*.sqlite3
+styleme.db
+
+# OS generated files
+.DS_Store
