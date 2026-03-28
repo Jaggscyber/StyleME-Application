@@ -1,0 +1,73 @@
+.chat-layout {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Base Wrapper styles */
+.sidebar-wrapper {
+  height: 100vh;
+  z-index: 1000; /* Ensures sidebars stay on top when sliding in */
+  background-color: white; /* Prevents seeing through the sidebars */
+}
+
+/* 1. Make the overlay visible and clickable */
+.mobile-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4); /* Dark dimming effect */
+  z-index: 900; /* Sits below sidebars (1000) but above chat area */
+  cursor: pointer;
+  animation: fadeIn 0.2s ease-in-out;
+  display: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* --- Tablet: Right Sidebar Slide-in --- */
+@media (max-width: 1024px) {
+  .right-wrapper {
+    position: fixed;
+    right: 0;
+    top: 0;
+    transform: translateX(100%); /* Pushed completely off-screen to the right */
+    transition: transform 0.3s ease-in-out;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1); /* Adds depth when sliding over */
+  }
+  
+  .right-wrapper.open {
+    transform: translateX(0); /* Slides back onto screen */
+  }
+}
+
+/* --- Mobile: Left Sidebar Slide-in --- */
+@media (max-width: 768px) {
+  .left-wrapper {
+    position: fixed;
+    left: 0;
+    top: 0;
+    transform: translateX(-100%); /* Pushed completely off-screen to the left */
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+  }
+  
+  .left-wrapper.open {
+    transform: translateX(0); 
+  }
+  
+  .mobile-overlay {
+    display: block; /* Only show on mobile */
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.4);
+    z-index: 90;
+  }
+}
